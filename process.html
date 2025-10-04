@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Blog — OM Granite</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+   
+.section h1 {
+  font-family: 'Lora', serif;
+  font-size: 36px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.section p.muted {
+  text-align: center;
+  color: var(--muted);
+  margin-bottom: 30px;
+}
+
+.card {
+  background: #fff;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(16,24,40,0.06);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 16px;
+}
+
+.card-body h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: var(--dark);
+}
+
+.card-body p.muted {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(16,24,40,0.12);
+}
+
+
+
+  </style>
+  <body>
+    
+  <header class="site-header"> <div class="container topbar">
+      <div class="left">
+        <img src="logo-placeholder.png" alt="Logo" class="logo">
+        <div class="brand">OM GRANITES</div>
+      </div>
+      <div class="right">
+        <nav class="main-nav" id="main-nav">
+          <a href="index.html">Home</a>
+          <a href="collections.html">Collections</a>
+         <a href="process.html">Blog</a>
+          <a href="about.html">About</a>
+         
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main>
+<section class="section">
+  <div class="container">
+    <h1>Quarry, Processing Unit, and Stock Yard</h1>
+    <p class="muted">Learn how natural stones go from raw extraction to finished products ready for your projects.</p>
+
+    <div class="grid grid-cols-3" style="margin-top:30px;">
+      
+      <article class="card">
+        <img src="quarry.png" alt="Quarry">
+        <div class="card-body">
+          <h3>Quarry</h3>
+          <p class="muted">
+            The quarry is where raw blocks of granite and marble are extracted. Precision cutting machinery ensures minimal fractures, and only high-quality sections are selected for further processing.
+          </p>
+        </div>
+      </article>
+
+      
+      <article class="card">
+        <img src="processing.webp" alt="Processing Unit">
+        <div class="card-body">
+          <h3>Processing Unit</h3>
+          <p class="muted">
+            Raw blocks are cut, polished, and finished in the processing unit. Skilled operators and advanced machinery transform stones into slabs, tiles, and custom products, ensuring consistent quality.
+          </p>
+        </div>
+      </article>
+
+      
+      <article class="card">
+        <img src="stock.avif" alt="Stock Yard">
+        <div class="card-body">
+          <h3>Stock Yard</h3>
+          <p class="muted">
+            Finished stones are stored in the stock yard, organized by type and size. Proper storage maintains quality and enables quick delivery to showrooms or client projects.
+          </p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+ <div>
+         <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="logo-placeholder.png" alt="logo" style="height:100px">
+        <p class="muted">Crafting elegance with granite and marble since our foundation.</p>
+      </div>
+      <div>
+        
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p class="muted">Sabarkantha, Gujarat<br>Phone: <a href="tel:+911234567890">+91-12345 67890</a><br>Email: <a href="mailto:marketing@rkmarble.com">marketing@omgranite.com</a></p>
+      </div>
+    </div>
+    <div class="center small">© <span id="year"></span> OM Granite</div>
+  </footer>
+</body>
+</html>
